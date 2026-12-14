@@ -1,0 +1,28 @@
+{
+  "$schema": "../../eywaria/packages/system/cli/registry-cli/schema/eywaria.registration.schema.json",
+  "schemaVersion": 1,
+  "eywarians": [
+    {
+      "eywarianId": "eywaria-tpl-gamespa",
+      "displayName": "Game SPA",
+      "kind": "app",
+      "definitions": ["packages/eywarian/src"],
+      "users": "owner-reach",
+      "origins": ["http://localhost:4260", "http://127.0.0.1:4260"]
+    }
+  ],
+  "apps": [
+    {
+      "id": "eywaria-tpl-gamespa-web",
+      "name": "Game SPA",
+      "kind": "web-app",
+      "path": "packages/app",
+      "eywarian": "eywaria-tpl-gamespa",
+      "channels": ["web-cdn"],
+      "build": {
+        "command": "pnpm build",
+        "output": "dist"
+      }
+    }
+  ]
+}
