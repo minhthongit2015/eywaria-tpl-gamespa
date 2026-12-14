@@ -1,0 +1,2 @@
+import{Cn as e,Ct as t,Nt as n,Wt as r,ln as i,wt as a,yn as o}from"./index-CoiltTWr.js";var s=n({padding:`16px`}),c=n=>{let[c,l]=e(n,[`component`,`sx`,`class`,`children`]),u=t(()=>c.sx);return i(r,o(l,{component:c.component||`div`,get class(){return a(s,u(),c.class)},get children(){return c.children}}))};export{c as t};
+//# sourceMappingURL=CardContent-BEwPyOIe.js.map
